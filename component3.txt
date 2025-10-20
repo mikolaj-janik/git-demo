@@ -6,7 +6,7 @@ feature0
 feature0
 feature0
 feature0
-feature0 and feature1
+feature0
 feature0
 feature0
 feature0
